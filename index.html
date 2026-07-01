@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>임영순</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:skyblue;
+    font-family:"맑은 고딕", sans-serif;
+}
+
+#wrap{
+    width:100%;
+    height:100vh;
+    border:10px solid red;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+/* 상단 사진 */
+#profile{
+    width:450px;
+    height:auto;
+    border:5px solid white;
+    border-radius:15px;
+    box-shadow:5px 5px 10px gray;
+}
+
+/* 꽃 사진 영역 */
+#flowers{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    margin:20px 0;
+}
+
+#flowers img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border:4px solid white;
+    border-radius:15px;
+    box-shadow:3px 3px 8px gray;
+}
+
+/* 이름 */
+h1{
+    font-size:60px;
+    color:white;
+    text-shadow:3px 3px 5px black;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="wrap">
+
+    <!-- 상단 사진 -->
+    <img id="profile"
+         src="https://raw.githubusercontent.com/jangmiya4665/ax/main/KakaoTalk_20260616_165217943.jpg"
+         alt="내 사진">
+
+    <!-- 가운데 꽃 사진 -->
+    <div id="flowers">
+
+        <img src="https://raw.githubusercontent.com/jangmiya4665/ax/main/%EB%A3%A8%EC%97%98%EB%A6%AC%EC%95%84.png"
+             alt="루엘리아">
+
+        <img src="https://raw.githubusercontent.com/jangmiya4665/ax/main/%EC%9D%BC%EC%9D%BC%EC%B4%88.png"
+             alt="일일초">
+
+        <img src="https://raw.githubusercontent.com/jangmiya4665/ax/main/%ED%81%AC%EB%A1%9C%EC%82%B0%EB%93%9C%EB%9D%BC.png"
+             alt="크로산드라">
+
+    </div>
+
+    <!-- 하단 이름 -->
+    <h1>임영순</h1>
+
+</div>
+
+</body>
+</html>
